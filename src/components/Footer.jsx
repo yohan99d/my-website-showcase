@@ -55,6 +55,15 @@ const Footer = () => {
             </div>
           ))}
         </div>
+        <div className="mx-5 mt-10 flex items-center gap-4">
+          <a href="/about#brochures" className="shrink-0 bg-white p-2" aria-label="Open the brochure downloads">
+            <img src="/brochure-qr.svg" alt="QR code linking to the brochure downloads" width={80} height={80} className="h-20 w-20" />
+          </a>
+          <p className="max-w-xs text-xs leading-relaxed text-white/75">
+            <span className="block font-semibold uppercase text-white">Our brochures</span>
+            Scan the code to open our brochures on your phone.
+          </p>
+        </div>
         <div className="px-4 py-4 mt-4 mb-10 border-t border-white/10 md:flex md:items-center md:justify-between text-xs">
           <span className="text-xs sm:text-center">
             © 2026{" "}

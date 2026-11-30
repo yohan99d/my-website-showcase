@@ -5,6 +5,7 @@ import InfoCards from "../components/InfoCards";
 import ServicesSection from "../components/ServicesSection";
 import ActOnIt from "../components/ActOnIt";
 import Partners from "../components/Partners";
+import BrochureQR from "../components/BrochureQR";
 import DecisionPlatform from "../components/DecisionPlatform";
 
 export const Route = createFileRoute("/")({
@@ -40,6 +41,7 @@ function Index() {
       <ServicesSection />
       <ActOnIt />
       <Partners />
+      <BrochureQR />
       <DecisionPlatform />
     </>
   );

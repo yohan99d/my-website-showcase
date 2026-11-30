@@ -247,7 +247,7 @@ function AboutPage() {
             <div className="mx-auto w-60 bg-white p-5 text-center text-brand-blue shadow-card">
               <img src="/brochure-qr.svg" alt="QR code linking to the brochure downloads" className="h-auto w-full" width={200} height={200} />
               <p className="mt-3 flex items-center justify-center gap-2 text-xs font-bold uppercase tracking-wider">
-                <QrCode className="h-4 w-4" aria-hidden="true" /> Scan to download
+                <QrCode className="h-4 w-4" aria-hidden="true" /> Scan for brochures
               </p>
             </div>
           </FadeInUp>

@@ -1,9 +1,7 @@
-import GlowBackground from "./GlowBackground";
-
 function PageHero({ eyebrow, title, highlight, description }) {
   return (
-    <section className="relative overflow-hidden bg-gradient-to-br from-brand-blue via-brand-blue to-brand-blue-deep py-16 lg:py-28">
-      <GlowBackground />
+    <section className="relative overflow-hidden bg-gradient-to-br from-brand-blue-deep via-brand-blue to-brand-blue-deep py-16 lg:py-28">
+      <div className="pointer-events-none absolute inset-0 bg-grid opacity-35" aria-hidden="true" />
 
       <div className="relative z-10 mx-auto max-w-7xl px-5 text-white">
         <div className="max-w-3xl">
