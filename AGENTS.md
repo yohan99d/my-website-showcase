@@ -10,3 +10,4 @@
 <!-- LOVABLE:END -->
 
 - Keep the Services overview at `/services` and place each core service in a separate leaf page under `/services/`; use a shared data-driven detail template so service pages stay consistent.
+- Serve images, logos and downloads as plain files in `public/` (not `.asset.json` CDN pointers); the site is hosted as a static cPanel export and run on localhost, where the Lovable CDN path doesn't exist.

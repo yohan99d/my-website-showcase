@@ -1,53 +1,29 @@
-import aciAsset from "../assets/client-logos/aci-transparent.png.asset.json";
-import ajinomotoAsset from "../assets/client-logos/ajinomoto-global-logo.png.asset.json";
-import akijInsafAsset from "../assets/client-logos/akij-insaf.png.asset.json";
-import akijResourcesAsset from "../assets/client-logos/akij-resources-logo.png.asset.json";
-import akijVentureAsset from "../assets/client-logos/akij-venture-logo.png.asset.json";
-import aquaPaintAsset from "../assets/client-logos/aqua-paint.png.asset.json";
-import bauAsset from "../assets/client-logos/bau.png.asset.json";
-import bombaySweetsAsset from "../assets/client-logos/bombay-sweets.png.asset.json";
-import dxnAsset from "../assets/client-logos/dxn.png.asset.json";
-import eliteSteelAsset from "../assets/client-logos/elite-steel-logo.png.asset.json";
-import gemconAsset from "../assets/client-logos/gemcon-group.avif.asset.json";
-import careNutritionAsset from "../assets/client-logos/care-nutrition.webp.asset.json";
-import icddrbAsset from "../assets/client-logos/icddrb-Logo-Vector.svg-.png.asset.json";
-import kishwanAsset from "../assets/client-logos/kishwan.png.asset.json";
-import mgiAsset from "../assets/client-logos/mgi-logo.png.asset.json";
-import newZealandDairyAsset from "../assets/client-logos/new-zealand-dairy-logo.png.asset.json";
-import ovijatAsset from "../assets/client-logos/ovijat.png.asset.json";
-import pranAsset from "../assets/client-logos/pran-updated.png.asset.json";
-import reveAsset from "../assets/client-logos/reve-group.png.asset.json";
-import sauAsset from "../assets/client-logos/sher-e-bangla-agricultural-university.png.asset.json";
-import senaKalyanAsset from "../assets/client-logos/sena-kalyan.png.asset.json";
-import shajibBrotherAsset from "../assets/client-logos/shajib-brother-group.png.asset.json";
-import squareFoodAsset from "../assets/client-logos/square-food-and-beverage.png.asset.json";
-import unitedGroupAsset from "../assets/client-logos/united-group.svg.asset.json";
 
 const clients = [
-  { name: "icddr,b", logo: icddrbAsset.url },
-  { name: "PRAN", logo: pranAsset.url },
-  { name: "Shajib Brother GP", logo: shajibBrotherAsset.url },
-  { name: "Akij Venture", logo: akijVentureAsset.url },
-  { name: "Akij INSAF", logo: akijInsafAsset.url, logoSize: "h-14 max-w-[82%]" },
-  { name: "Akij Resources", logo: akijResourcesAsset.url },
-  { name: "Meghna Group", logo: mgiAsset.url },
-  { name: "Care Nutrition", logo: careNutritionAsset.url },
-  { name: "ACI", logo: aciAsset.url },
-  { name: "Gemcon Group", logo: gemconAsset.url },
-  { name: "Sher-e-Bangla Agricultural University", logo: sauAsset.url },
-  { name: "Banoful Kishwan Group", logo: kishwanAsset.url },
-  { name: "United Group", logo: unitedGroupAsset.url, invert: true },
-  { name: "DXN", logo: dxnAsset.url },
-  { name: "Sena Kalyan Constructions & Developments", logo: senaKalyanAsset.url },
-  { name: "Elite Steel", logo: eliteSteelAsset.url },
-  { name: "Aqua Paint", logo: aquaPaintAsset.url },
-  { name: "Reve Group", logo: reveAsset.url },
-  { name: "Ajinomoto", logo: ajinomotoAsset.url },
-  { name: "Bombay Sweets & Co. Ltd.", logo: bombaySweetsAsset.url },
-  { name: "Ovijat Food & Beverage Industries Ltd.", logo: ovijatAsset.url },
-  { name: "Bangladesh Agricultural University", logo: bauAsset.url },
-  { name: "New Zealand Dairy", logo: newZealandDairyAsset.url },
-  { name: "Square Food & Beverage Ltd.", logo: squareFoodAsset.url, logoSize: "h-20 max-w-[96%] -translate-y-1" },
+  { name: "icddr,b", logo: "/client-logos/icddrb-Logo-Vector.svg-.png" },
+  { name: "PRAN", logo: "/client-logos/pran-updated.png" },
+  { name: "Shajib Brother GP", logo: "/client-logos/shajib-brother-group.png" },
+  { name: "Akij Venture", logo: "/client-logos/akij-venture-logo.png" },
+  { name: "Akij INSAF", logo: "/client-logos/akij-insaf.png", logoSize: "h-14 max-w-[82%]" },
+  { name: "Akij Resources", logo: "/client-logos/akij-resources-logo.png" },
+  { name: "Meghna Group", logo: "/client-logos/mgi-logo.png" },
+  { name: "Care Nutrition", logo: "/client-logos/care-nutrition.webp" },
+  { name: "ACI", logo: "/client-logos/aci-transparent.png" },
+  { name: "Gemcon Group", logo: "/client-logos/gemcon-group.avif" },
+  { name: "Sher-e-Bangla Agricultural University", logo: "/client-logos/sher-e-bangla-agricultural-university.png" },
+  { name: "Banoful Kishwan Group", logo: "/client-logos/kishwan.png" },
+  { name: "United Group", logo: "/client-logos/united-group.svg", invert: true },
+  { name: "DXN", logo: "/client-logos/dxn.png" },
+  { name: "Sena Kalyan Constructions & Developments", logo: "/client-logos/sena-kalyan.png" },
+  { name: "Elite Steel", logo: "/client-logos/elite-steel-logo.png" },
+  { name: "Aqua Paint", logo: "/client-logos/aqua-paint.png" },
+  { name: "Reve Group", logo: "/client-logos/reve-group.png" },
+  { name: "Ajinomoto", logo: "/client-logos/ajinomoto-global-logo.png" },
+  { name: "Bombay Sweets & Co. Ltd.", logo: "/client-logos/bombay-sweets.png" },
+  { name: "Ovijat Food & Beverage Industries Ltd.", logo: "/client-logos/ovijat.png" },
+  { name: "Bangladesh Agricultural University", logo: "/client-logos/bau.png" },
+  { name: "New Zealand Dairy", logo: "/client-logos/new-zealand-dairy-logo.png" },
+  { name: "Square Food & Beverage Ltd.", logo: "/client-logos/square-food-and-beverage.png", logoSize: "h-20 max-w-[96%] -translate-y-1" },
 ];
 
 const Partners = () => {

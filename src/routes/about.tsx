@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { MdOutlinePublic, MdOutlineShield, MdOutlineHandshake } from "react-icons/md";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, Download, QrCode } from "lucide-react";
+import { useEffect } from "react";
 
 import PageHero from "../components/PageHero";
 import FadeInUp from "../components/FadeInUp";
@@ -85,7 +86,20 @@ const SERVICE_LINES = [
   { title: "Training", path: "/services/training", text: "Practical learning for teams working with quality and standards." },
 ];
 
+const BROCHURES = [
+  { title: "Company Brochure", text: "Our full range of testing, inspection, certification and training services.", file: "/downloads/brochure.pdf", name: "brochure.pdf" },
+  { title: "Restaurant Audit Brochure", text: "How our restaurant and food-service audits protect your guests and your brand.", file: "/downloads/restaurant-audit-brochure.pdf", name: "restaurant-audit-brochure.pdf" },
+];
+
 function AboutPage() {
+  useEffect(() => {
+    if (window.location.hash !== "#brochures") return;
+    const t = window.setTimeout(() => {
+      document.getElementById("brochures")?.scrollIntoView({ behavior: "smooth", block: "start" });
+    }, 300);
+    return () => window.clearTimeout(t);
+  }, []);
+
   return (
     <>
       <PageHero
@@ -198,6 +212,45 @@ function AboutPage() {
               </FadeInUp>
             ))}
           </div>
+        </div>
+      </section>
+
+      <section id="brochures" className="relative scroll-mt-24 overflow-hidden bg-brand-blue-deep px-5 py-16 text-white lg:py-24">
+        <GlowBackground />
+        <div className="custom-container relative z-10 grid grid-cols-1 items-center gap-12 lg:grid-cols-[minmax(0,1fr)_auto]">
+          <FadeInUp>
+            <p className="eyebrow text-brand-cyan-light">Downloads</p>
+            <h2 className="mt-4 font-gotham text-3xl font-black uppercase leading-[0.95] tracking-tight lg:text-5xl">
+              Take our <span className="gradient-text">brochures</span> with you
+            </h2>
+            <p className="mt-5 max-w-xl text-base leading-relaxed text-white/75">
+              Download a copy to read later or share with your team.
+            </p>
+            <div className="mt-9 grid gap-4 sm:grid-cols-2">
+              {BROCHURES.map((b) => (
+                <a
+                  key={b.file}
+                  href={b.file}
+                  download={b.name}
+                  className="group flex flex-col border border-white/15 bg-white/5 p-6 transition-colors duration-300 hover:border-brand-green-light hover:bg-white/10"
+                >
+                  <h3 className="font-gotham text-lg font-black uppercase">{b.title}</h3>
+                  <p className="mt-2 flex-1 text-sm leading-relaxed text-white/70">{b.text}</p>
+                  <span className="mt-6 inline-flex w-fit items-center gap-2 bg-brand-green-light px-5 py-3 text-xs font-bold uppercase tracking-wider text-brand-blue transition-colors group-hover:bg-white">
+                    <Download className="h-4 w-4" aria-hidden="true" /> Download PDF
+                  </span>
+                </a>
+              ))}
+            </div>
+          </FadeInUp>
+          <FadeInUp delay="delay-200">
+            <div className="mx-auto w-60 bg-white p-5 text-center text-brand-blue shadow-card">
+              <img src="/brochure-qr.svg" alt="QR code linking to the brochure downloads" className="h-auto w-full" width={200} height={200} />
+              <p className="mt-3 flex items-center justify-center gap-2 text-xs font-bold uppercase tracking-wider">
+                <QrCode className="h-4 w-4" aria-hidden="true" /> Scan to download
+              </p>
+            </div>
+          </FadeInUp>
         </div>
       </section>
 
