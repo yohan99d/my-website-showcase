@@ -10,33 +10,141 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AboutRouteImport } from './routes/about'
+import { Route as ContactRouteImport } from './routes/contact'
+import { Route as EventsRouteImport } from './routes/events'
+import { Route as ServicesRouteImport } from './routes/services'
+import { Route as ServicesCertificationRouteImport } from './routes/services_.certification'
+import { Route as ServicesInspectionRouteImport } from './routes/services_.inspection'
+import { Route as ServicesTestingRouteImport } from './routes/services_.testing'
+import { Route as ServicesTrainingRouteImport } from './routes/services_.training'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AboutRoute = AboutRouteImport.update({
+  id: '/about',
+  path: '/about',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EventsRoute = EventsRouteImport.update({
+  id: '/events',
+  path: '/events',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServicesRoute = ServicesRouteImport.update({
+  id: '/services',
+  path: '/services',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServicesCertificationRoute = ServicesCertificationRouteImport.update({
+  id: '/services_/certification',
+  path: '/services/certification',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServicesInspectionRoute = ServicesInspectionRouteImport.update({
+  id: '/services_/inspection',
+  path: '/services/inspection',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServicesTestingRoute = ServicesTestingRouteImport.update({
+  id: '/services_/testing',
+  path: '/services/testing',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServicesTrainingRoute = ServicesTrainingRouteImport.update({
+  id: '/services_/training',
+  path: '/services/training',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/contact': typeof ContactRoute
+  '/events': typeof EventsRoute
+  '/services': typeof ServicesRoute
+  '/services/certification': typeof ServicesCertificationRoute
+  '/services/inspection': typeof ServicesInspectionRoute
+  '/services/testing': typeof ServicesTestingRoute
+  '/services/training': typeof ServicesTrainingRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/contact': typeof ContactRoute
+  '/events': typeof EventsRoute
+  '/services': typeof ServicesRoute
+  '/services/certification': typeof ServicesCertificationRoute
+  '/services/inspection': typeof ServicesInspectionRoute
+  '/services/testing': typeof ServicesTestingRoute
+  '/services/training': typeof ServicesTrainingRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/contact': typeof ContactRoute
+  '/events': typeof EventsRoute
+  '/services': typeof ServicesRoute
+  '/services_/certification': typeof ServicesCertificationRoute
+  '/services_/inspection': typeof ServicesInspectionRoute
+  '/services_/testing': typeof ServicesTestingRoute
+  '/services_/training': typeof ServicesTrainingRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/about'
+    | '/contact'
+    | '/events'
+    | '/services'
+    | '/services/certification'
+    | '/services/inspection'
+    | '/services/testing'
+    | '/services/training'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/about'
+    | '/contact'
+    | '/events'
+    | '/services'
+    | '/services/certification'
+    | '/services/inspection'
+    | '/services/testing'
+    | '/services/training'
+  id:
+    | '__root__'
+    | '/'
+    | '/about'
+    | '/contact'
+    | '/events'
+    | '/services'
+    | '/services_/certification'
+    | '/services_/inspection'
+    | '/services_/testing'
+    | '/services_/training'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AboutRoute: typeof AboutRoute
+  ContactRoute: typeof ContactRoute
+  EventsRoute: typeof EventsRoute
+  ServicesRoute: typeof ServicesRoute
+  ServicesCertificationRoute: typeof ServicesCertificationRoute
+  ServicesInspectionRoute: typeof ServicesInspectionRoute
+  ServicesTestingRoute: typeof ServicesTestingRoute
+  ServicesTrainingRoute: typeof ServicesTrainingRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +156,75 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/about': {
+      id: '/about'
+      path: '/about'
+      fullPath: '/about'
+      preLoaderRoute: typeof AboutRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/events': {
+      id: '/events'
+      path: '/events'
+      fullPath: '/events'
+      preLoaderRoute: typeof EventsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services': {
+      id: '/services'
+      path: '/services'
+      fullPath: '/services'
+      preLoaderRoute: typeof ServicesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services_/certification': {
+      id: '/services_/certification'
+      path: '/services/certification'
+      fullPath: '/services/certification'
+      preLoaderRoute: typeof ServicesCertificationRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services_/inspection': {
+      id: '/services_/inspection'
+      path: '/services/inspection'
+      fullPath: '/services/inspection'
+      preLoaderRoute: typeof ServicesInspectionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services_/testing': {
+      id: '/services_/testing'
+      path: '/services/testing'
+      fullPath: '/services/testing'
+      preLoaderRoute: typeof ServicesTestingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services_/training': {
+      id: '/services_/training'
+      path: '/services/training'
+      fullPath: '/services/training'
+      preLoaderRoute: typeof ServicesTrainingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AboutRoute: AboutRoute,
+  ContactRoute: ContactRoute,
+  EventsRoute: EventsRoute,
+  ServicesRoute: ServicesRoute,
+  ServicesCertificationRoute: ServicesCertificationRoute,
+  ServicesInspectionRoute: ServicesInspectionRoute,
+  ServicesTestingRoute: ServicesTestingRoute,
+  ServicesTrainingRoute: ServicesTrainingRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
